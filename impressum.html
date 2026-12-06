@@ -13,7 +13,7 @@
 html,body{margin:0;background:#0A0716}
 body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#fff}
 a{color:#FF8A3D}a:hover{color:#FFD166}
-.foot{display:flex;gap:12px;justify-content:center;padding:20px 24px calc(20px + env(safe-area-inset-bottom,0px));font-size:14px;color:rgba(255,255,255,.55)}
+.foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:20px 24px calc(20px + env(safe-area-inset-bottom,0px));font-size:14px;color:rgba(255,255,255,.55)}
 .foot a{color:rgba(255,255,255,.75);text-decoration:none}.foot a:hover{color:#FFD166}
 
 body{background-image:radial-gradient(900px 600px at 8% -10%,rgba(255,61,139,.18),rgba(255,61,139,0) 70%),radial-gradient(800px 700px at 100% 30%,rgba(61,139,255,.14),rgba(61,139,255,0) 70%)}
@@ -37,11 +37,14 @@ address{font-style:normal}
 <h2>Angaben gemäß § 5 DDG</h2>
 <address>Chris L. Volksbeck<br>Faberstrasse 12<br>20257 Hamburg<br>Germany</address>
 <h2>Kontakt</h2>
-<p>E-Mail: <a href="mailto:info@subty-tell.app">info@subty-tell.app</a></p>
+<p>E-Mail: <span class="em"></span></p>
 <h2>Verantwortlich für den Inhalt</h2>
 <address>Chris L. Volksbeck<br>Faberstrasse 12<br>20257 Hamburg<br>Germany</address>
 
 </main>
-<footer class="foot"><a href="impressum">Impressum</a><span>·</span><a href="datenschutz">Datenschutz / Privacy</a></footer>
+<footer class="foot"><a href="impressum">Impressum</a><span>·</span><a href="datenschutz">Datenschutz / Privacy</a><span>·</span><a href="nutzungsbedingungen">Nutzungsbedingungen / Terms</a></footer>
+<script>
+(function(){var u='info',d='subty-tell',t='app';document.querySelectorAll('.em').forEach(function(el){var a=document.createElement('a');a.href='mai'+'lto:'+u+'@'+d+'.'+t;a.textContent=u+'@'+d+'.'+t;el.appendChild(a);});})();
+</script>
 </body>
 </html>
